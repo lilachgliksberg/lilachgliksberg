@@ -9,7 +9,7 @@ My interests lie in statistical modeling, data analysis, and applying quantitati
 ## Education
 
 **M.Sc. in Statistics and Data Science**  
-Tel Aviv University | Starting October 2026
+Tel Aviv University | 2026-Present
 
 **B.Sc. in Statistics, Data Analysis and Economics**  
 Ben-Gurion University of the Negev | 2023–2027  
