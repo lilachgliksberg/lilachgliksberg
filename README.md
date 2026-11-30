@@ -2,9 +2,7 @@
 
 ### Statistics & Data Science | Data Analytics | Python, R & SQL
 
-I'm a Statistics, Data Analysis and Economics undergraduate at Ben-Gurion University of the Negev, with a GPA of 94.4 and an Academic Excellence Certificate.
-
-I'm beginning my M.Sc. in Statistics and Data Science at Tel Aviv University in October 2026.
+I'm an M.Sc. student in Statistics and Data Science at Tel Aviv University, while completing my B.Sc. in Statistics, Data Analysis and Economics at Ben-Gurion University of the Negev (GPA 94.4, Academic Excellence Certificate).
 
 My interests lie in statistical modeling, data analysis, and applying quantitative methods to solve real-world problems. I enjoy combining statistical reasoning, programming, and data visualization to turn complex datasets into meaningful insights.
 
