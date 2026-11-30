@@ -24,7 +24,7 @@ GPA: 94.4 | Academic Excellence Certificate
 | Databases | SQL Server, Database Design, Advanced SQL |
 | Business Intelligence | Power BI, Data Modeling, Dashboards |
 | Data Visualization | R, Power BI |
-| Additional Tools | Excel, Pivot Tables |
+| Additional Tools | Excel, Pivot Tables, Git & GitHub, Claude Code |
 
 ## Featured Project
 
